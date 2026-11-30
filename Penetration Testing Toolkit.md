@@ -54,7 +54,7 @@ We have structured the toolkit around the standard penetration testing methodolo
 
 ### 🔗 Ready to build your toolkit?
 
-[![Get Toolkit](https://img.shields.io/badge/🛡️_GET_TOOLKIT-000000?style=for-the-badge&logoColor=white)](https://share.google/VH6XEoGGUFsxqqlF1)
+[![Get Toolkit](https://img.shields.io/badge/🛡️_GET_TOOLKIT-000000?style=for-the-badge&logoColor=white)](https://share.google/LHDAb2iJQl1yQV9db)
 
 </div>
 
@@ -87,7 +87,7 @@ Once inside the container, you have access to the full arsenal. You can launch M
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-00FF41?style=for-the-badge&logoColor=black)](https://share.google/VH6XEoGGUFsxqqlF1)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-00FF41?style=for-the-badge&logoColor=black)](https://share.google/LHDAb2iJQl1yQV9db)
 
 </div>
 
@@ -150,7 +150,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start testing today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF5252?style=for-the-badge&logoColor=white)](https://share.google/VH6XEoGGUFsxqqlF1)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF5252?style=for-the-badge&logoColor=white)](https://share.google/LHDAb2iJQl1yQV9db)
 
 <sub>Crafted with precision and ❤️ by the Penetration Testing Toolkit community</sub>
 
